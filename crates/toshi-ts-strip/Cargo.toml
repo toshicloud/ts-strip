@@ -7,6 +7,7 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 description = "Zero-dependency, line-preserving TypeScript type stripper"
+readme = "../../README.md"
 keywords = ["typescript", "javascript", "strip", "transpile", "line-preserving"]
 categories = ["development-tools", "parser-implementations"]
 
